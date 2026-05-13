@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+👋 Hello, I'm Mac Rodolf Basilla and I like to code then and now and I find doint it very interesting!
+
+💻 Right now I am comfortable on working with Next JS(Typescript + Tailwind CSS) and I want to learn other instruments that will help me as a developer like React Native and most importantly coding languages outside web development like C or C++ 
+
+  
